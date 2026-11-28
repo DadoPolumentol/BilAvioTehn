@@ -1,0 +1,659 @@
+Question
+Koliko pitanja ima test?
+
+Answer
+15 pitanja.
+
+Question
+Koliko pitanja u testu je iz ispitivanja magnetnim česticama (MT)?
+
+Answer
+12 pitanja.
+
+Question
+Koliko pitanja u testu je iz ispitivanja vrtložnim strujama (ECT)?
+
+Answer
+3 pitanja.
+
+Question
+Koliko bodova nosi svako pitanje?
+
+Answer
+1 bod.
+
+Question
+Koliko ponuđenih odgovora ima svako pitanje i koliko je tačnih?
+
+Answer
+Tri ponuđena odgovora, samo jedan je tačan.
+
+Question
+Koliko pitanja iz oblasti "Osnove i priprema površine" ima u testu?
+
+Answer
+2 pitanja.
+
+Question
+Koliko pitanja iz oblasti "Sredstva za otkrivanje" ima u testu?
+
+Answer
+2 pitanja.
+
+Question
+Koliko pitanja iz oblasti "Metode, oprema i struje" ima u testu?
+
+Answer
+2 pitanja.
+
+Question
+Koliko pitanja iz oblasti "Pravci magnetizacije" ima u testu?
+
+Answer
+1 pitanje.
+
+Question
+Koliko pitanja iz oblasti "Jačina magnetnog polja i merenje" ima u testu?
+
+Answer
+2 pitanja.
+
+Question
+Koliko pitanja iz oblasti "Defekti i indikacije" ima u testu?
+
+Answer
+2 pitanja.
+
+Question
+Koliko pitanja iz oblasti "Demagnetizacija, osoblje i izveštaj" ima u testu?
+
+Answer
+1 pitanje.
+
+Question
+Koliko pitanja iz oblasti "Vrtložne struje (ECT)" ima u testu?
+
+Answer
+3 pitanja.
+
+Question
+Koja ocena odgovara broju bodova 0–7?
+
+Answer
+Ocena 1.
+
+Question
+Koja ocena odgovara 8 bodova?
+
+Answer
+Ocena 2.
+
+Question
+Koja ocena odgovara 9–11 bodova?
+
+Answer
+Ocena 3.
+
+Question
+Koja ocena odgovara 12–13 bodova?
+
+Answer
+Ocena 4.
+
+Question
+Koja ocena odgovara 14–15 bodova?
+
+Answer
+Ocena 5.
+
+Question
+Šta je magnetizacija u ispitivanju magnetnim česticama?
+
+Answer
+Stvaranje magnetnog polja u delu da bi se otkrile greške na površini i neposredno ispod nje.
+
+Question
+Koji se materijali ispituju magnetnim česticama?
+
+Answer
+Samo feromagnetni materijali – čelik i gvožđe.
+
+Question
+Koji se materijali ne mogu ispitivati magnetnim česticama?
+
+Answer
+Aluminijum, titanijum, bakar, plastika i kompoziti.
+
+Question
+Zašto se radi priprema površine?
+
+Answer
+Da bi rezultati bili tačni i pouzdani.
+
+Question
+Kako nečistoće na površini utiču na ispitivanje?
+
+Answer
+Smanjuju osetljivost i mogu prekriti ili lažno prikazati indikacije.
+
+Question
+Šta treba ukloniti sa površine pre ispitivanja?
+
+Answer
+Rđu, ulje, mast, metalne kapi, prljavštinu i antikorozioni premaz.
+
+Question
+Da li ulje i mast pomažu pri ispitivanju?
+
+Answer
+Ne, i oni smetaju.
+
+Question
+Čime se površina ponekad brusi?
+
+Answer
+Brusnim papirom ili lokalnim brušenjem.
+
+Question
+Zašto se površina ponekad brusi?
+
+Answer
+Da se uklone neravnine i omogući tačno tumačenje indikacija.
+
+Question
+Šta brušenje ne sme da uradi?
+
+Answer
+Ne sme oštetiti materijal.
+
+Question
+Pod kojim uslovima se površina pod tankom nemagnetnom bojom može ispitati?
+
+Answer
+Ako sloj nije prekinut i nije deblji od 50 µm.
+
+Question
+Koja se sredstva za otkrivanje koriste?
+
+Answer
+Feromagnetni prahovi (suvi) i feromagnetne boje – suspenzije (čestice u tečnosti).
+
+Question
+Koja je funkcija praha?
+
+Answer
+Čestice se nagomilavaju na mestu rasipanja polja i tako pokažu grešku.
+
+Question
+Kako se sredstvo nanosi?
+
+Answer
+Sprejom, natapanjem ili raspršavanjem, neposredno pre ili tokom magnetizacije.
+
+Question
+Dokle se kod suspenzije zadržava polje?
+
+Answer
+Dok se najveći deo tečnosti ne ocedi (osuši) sa površine.
+
+Question
+Zašto se kod suspenzije polje zadržava dok se tečnost ne ocedi?
+
+Answer
+Da se indikacija ne izbriše.
+
+Question
+Šta daje veću osetljivost na površinske greške: suspenzija ili suvi prah?
+
+Answer
+Suspenzija.
+
+Question
+Koja sredstva obično imaju veću osetljivost: fluorescentna ili obojena?
+
+Answer
+Fluorescentna.
+
+Question
+Zašto fluorescentna sredstva imaju veću osetljivost?
+
+Answer
+Zbog većeg kontrasta.
+
+Question
+Pod kojom svetlošću se posmatraju fluorescentna sredstva?
+
+Answer
+Pod UV svetlom.
+
+Question
+Kako se proverava ispravnost sredstva?
+
+Answer
+Periodično, na komponenti ili uzorku sa poznatom greškom.
+
+Question
+Kojim strujama se može raditi ispitivanje magnetnim česticama?
+
+Answer
+Naizmeničnom strujom (AC), jednosmernom strujom (DC) i permanentnim magnetima.
+
+Question
+Za šta je dobra naizmenična struja (AC)?
+
+Answer
+Za površinske greške i pukotine – bolja osetljivost na površini.
+
+Question
+Za šta je dobra jednosmerna struja (DC)?
+
+Answer
+Za dublje prodiranje polja i greške neposredno ispod površine.
+
+Question
+Koja se oprema koristi uz AC?
+
+Answer
+Elektromagnetni jaram, šipke sa protočnom strujom, kalem (provodnik).
+
+Question
+Koja se oprema koristi uz DC?
+
+Answer
+DC izvor ili permanentni magneti.
+
+Question
+Kada se koristi AC?
+
+Answer
+Podrazumevano, ako nije drugačije ugovoreno.
+
+Question
+Kada se koristi DC?
+
+Answer
+Samo ako se posebno ugovori.
+
+Question
+Koji su rizici kod ispitivanja šipkama?
+
+Answer
+Pregrevanje, izgaranje i pojava luka na mestu kontakta.
+
+Question
+Kako se sprečavaju pregrevanje, izgaranje i luk kod šipki?
+
+Answer
+Kontrolom jačine struje i trajanja magnetizacije.
+
+Question
+Zašto se područje tik uz polove jarma ne može pouzdano ispitati?
+
+Answer
+Prejako polje odbija čestice.
+
+Question
+Šta se radi sa područjima ispitivanja jarmom ili šipkama?
+
+Answer
+Preklapaju se, da ne ostanu neispitani delovi šava.
+
+Question
+Šta je bolje od jarma za ugaone spojeve nagiba manjeg od 90°?
+
+Answer
+Šipke ili namotaji (jaram nije prikladan).
+
+Question
+Pod kojim se uglom u odnosu na pravac polja greška najbolje otkriva?
+
+Answer
+Kada je upravna na pravac polja (oko 90°).
+
+Question
+Koja se greška može prevideti?
+
+Answer
+Greška paralelna sa poljem.
+
+Question
+Zašto se šav magnetiše u dva pravca?
+
+Answer
+Da se greške otkriju bez obzira na njihovu orijentaciju.
+
+Question
+Koji je optimalni ugao između dva pravca magnetizacije?
+
+Answer
+Oko 90°.
+
+Question
+Koliko je najveće dozvoljeno odstupanje od 90°?
+
+Answer
+30°.
+
+Question
+Kako se dobijaju dva pravca magnetizacije?
+
+Answer
+Jednom ili više metoda (jaram, šipke, kalem).
+
+Question
+Koja je preporučena jačina tangencijalnog polja za većinu feromagnetnih materijala?
+
+Answer
+2 – 6 kA/m.
+
+Question
+Od čega zavisi jačina polja?
+
+Answer
+Od tipa i debljine materijala, svrhe ispitivanja i opreme.
+
+Question
+Kakvo treba da bude polje?
+
+Answer
+Uniformno, ravnomerno raspoređeno.
+
+Question
+Kako se proverava jačina polja?
+
+Answer
+Komponentom sa poznatom (prirodnom ili veštačkom) greškom, merenjem Halovom sondom, proračunom ili drugim priznatim metodama.
+
+Question
+Šta je Halov efekat?
+
+Answer
+Kada struja teče kroz provodnik u magnetnom polju, nastaje napon (Halov napon) srazmeran jačini polja.
+
+Question
+Na kom principu radi Halova sonda?
+
+Answer
+Na Halovom efektu.
+
+Question
+Gde je merenje polja teško?
+
+Answer
+Na mestu nagle promene oblika dela i gde fluks napušta površinu.
+
+Question
+Čemu služi fluxgate magnetometar?
+
+Answer
+Za proveru (verifikaciju) jačine i pravca polja.
+
+Question
+Šta pokazuju indikatori fluksa?
+
+Answer
+Pravac i približnu veličinu polja na površini.
+
+Question
+Šta indikatori fluksa ne mogu dokazati?
+
+Answer
+Da je jačina polja prihvatljiva.
+
+Question
+Šta izaziva diskontinuitet (greška) u magnetnom polju?
+
+Answer
+Iskrivljenje (rasipanje) polja na mestu greške, gde se skupljaju čestice.
+
+Question
+Šta se otkriva na zavarenom spoju?
+
+Answer
+Pukotine, poroznost i korozija (na površini i blizu nje).
+
+Question
+Šta daje pogrešne rezultate?
+
+Answer
+Prljava površina i nepravilna magnetizacija.
+
+Question
+Šta može izazvati lažne indikacije?
+
+Answer
+Zarezi, nagle promene oblika i promena magnetne permeabilnosti (npr. u zoni uticaja toplote – ZUT).
+
+Question
+Šta znači skraćenica ZUT?
+
+Answer
+Zona uticaja toplote (Heat Affected Zone).
+
+Question
+Kada je indikacija linearna?
+
+Answer
+Kada je dužina veća od trostruke širine.
+
+Question
+Kada je indikacija nelinearna?
+
+Answer
+Kada je dužina manja ili jednaka trostrukoj širini.
+
+Question
+Šta čini ispitnu površinu zavarenog spoja?
+
+Answer
+Metal šava + osnovni metal po 10 mm sa svake strane.
+
+Question
+Kada se radi demagnetizacija?
+
+Answer
+Posle ispitivanja i pranja delova, u uređaju za demagnetizaciju.
+
+Question
+Koji je cilj demagnetizacije?
+
+Answer
+Ukloniti zaostalo magnetno polje iz dela.
+
+Question
+Šta zaostalo magnetno polje ometa?
+
+Answer
+Dalju obradu, zavarivanje i instrumente.
+
+Question
+Ko sme da radi ispitivanje magnetnim česticama?
+
+Answer
+Samo školovano lice sa posebnim ovlašćenjem za ovu metodu – bez obzira na licencu.
+
+Question
+Kako se zapisuju indikacije?
+
+Answer
+Opisom, skicom, fotografijom ili providnom lepljivom trakom (i videom, lakom, magnetnom trakom).
+
+Question
+Šta sadrži izveštaj?
+
+Answer
+Predmet, datum, vrstu magnetizacije i struje, sredstvo, rezultate i ime (potpis) ispitivača.
+
+Question
+Na šta treba paziti zbog bezbednosti?
+
+Answer
+Na otrovne i zapaljive materije, električnu bezbednost i UV zračenje.
+
+Question
+Šta je ispitivanje vrtložnim strujama (ECT)?
+
+Answer
+Elektromagnetna metoda ispitivanja bez razaranja (NDT) za električno provodljive materijale.
+
+Question
+Na čemu se zasniva ECT?
+
+Answer
+Na elektromagnetnoj indukciji.
+
+Question
+Šta teče kroz namotaj (kalem) sonde i šta stvara?
+
+Answer
+Naizmenična struja; stvara promenljivo primarno magnetno polje.
+
+Question
+Šta se indukuje u provodljivom delu?
+
+Answer
+Kružne struje – vrtložne struje (Foucaultove struje).
+
+Question
+Šta stvaraju vrtložne struje i šta to menja?
+
+Answer
+Sekundarno polje koje menja impedansu sonde.
+
+Question
+Kako instrument prikazuje pukotinu?
+
+Answer
+Kao promenu amplitude i/ili faze signala (pukotina menja tok vrtložnih struja).
+
+Question
+Šta je skin efekat (Skin Effect)?
+
+Answer
+Vrtložne struje su najjače blizu površine, a gustina im opada sa dubinom.
+
+Question
+Šta daje viša frekvencija kod ECT?
+
+Answer
+Površinsko ispitivanje – veća osetljivost na površinske pukotine.
+
+Question
+Šta daje niža frekvencija kod ECT?
+
+Answer
+Dublje prodiranje.
+
+Question
+Za šta se koristi površinska (pencil) sonda?
+
+Answer
+Za ravne površine, zavare, rupe.
+
+Question
+Za šta se koristi unutrašnja (bobbin) sonda?
+
+Answer
+Prolazi kroz cev.
+
+Question
+Za šta se koristi obuhvatna (encircling) sonda?
+
+Answer
+Postavlja se oko cevi ili šipke.
+
+Question
+Šta je apsolutna sonda?
+
+Answer
+Sonda sa jednim namotajem, meri ukupne karakteristike zone.
+
+Question
+Šta je diferencijalna sonda?
+
+Answer
+Sonda sa dva namotaja, meri razliku dve susedne zone – vrlo osetljiva na pukotine.
+
+Question
+Čemu služi referentni etalon sa poznatim veštačkim defektom?
+
+Answer
+Za podešavanje i proveru instrumenta.
+
+Question
+Šta je lift-off?
+
+Answer
+Udaljenost sonde od površine.
+
+Question
+Zašto je lift-off važan pri tumačenju signala?
+
+Answer
+Menja signal, pa svaka promena signala nije automatski pukotina.
+
+Question
+Gde se ECT koristi u vazduhoplovstvu?
+
+Answer
+Rupe za zakivke i pričvršćivače, delovi stajnog trapa, lopatice i diskovi turbine (zamorne pukotine).
+
+Question
+Šta se još meri ili poredi pomoću ECT?
+
+Answer
+Debljina nemagnetnih premaza i poređenje provodljivosti.
+
+Question
+Koje su prednosti ECT?
+
+Answer
+Velika osetljivost na male pukotine, rezultat odmah na ekranu, deo se ne oštećuje, često nije potreban kontaktni fluid.
+
+Question
+Koja su ograničenja ECT?
+
+Answer
+Samo provodljivi materijali, ograničena dubina prodiranja, geometrija može dati lažne signale, potrebno je obučeno osoblje.
+
+Question
+Brojevi za pamćenje: jačina tangencijalnog polja?
+
+Answer
+2 – 6 kA/m.
+
+Question
+Brojevi za pamćenje: ugao između dva pravca magnetizacije?
+
+Answer
+Oko 90°.
+
+Question
+Brojevi za pamćenje: najveće odstupanje od 90°?
+
+Answer
+30°.
+
+Question
+Brojevi za pamćenje: najveća debljina nemagnetne boje?
+
+Answer
+50 µm.
+
+Question
+Brojevi za pamćenje: ispitna površina pored šava?
+
+Answer
+10 mm sa svake strane.
+
+Question
+Brojevi za pamćenje: kada je indikacija linearna?
+
+Answer
+Dužina > 3 × širina.
+
+Question
+Brojevi za pamćenje: odnos frekvencije i dubine kod ECT?
+
+Answer
+Viša frekvencija = površina, niža frekvencija = dublje.
